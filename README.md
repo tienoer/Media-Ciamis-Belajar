@@ -211,23 +211,23 @@
          ======================================================= -->
     <section id="page-beranda" class="page-section">
       <!-- Hero Banner -->
-      <div class="relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-green-800 text-white edu-pattern">
-        <div class="absolute inset-0 bg-gradient-to-t from-blue-950/75 via-blue-900/50 to-transparent"></div>
+      <div class="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-900 to-emerald-900 text-white edu-pattern">
+        <div class="absolute inset-0 bg-slate-950/55"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
           <div class="grid lg:grid-cols-12 gap-8 items-center">
             <!-- Left Hero Copy -->
             <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
-              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur border border-white/25 text-xs sm:text-sm font-semibold text-amber-300">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/75 backdrop-blur border border-amber-300/50 text-xs sm:text-sm font-semibold text-amber-300">
                 <i data-lucide="sparkles" class="w-4 h-4"></i>
                 <span>Dari Guru Ciamis, Untuk Pendidikan Ciamis.</span>
               </div>
 
-              <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+              <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-sm">
                 SELAMAT DATANG DI <span class="text-amber-300">MCB</span>
               </h1>
 
-              <p class="text-base sm:text-lg text-blue-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+              <p class="text-base sm:text-lg text-white/95 max-w-2xl mx-auto lg:mx-0 leading-relaxed drop-shadow-sm">
                 Ruang Berbagi Game dan Media Pembelajaran Digital Guru Kabupaten Ciamis. Mainkan langsung di HP Android tanpa instal aplikasi, atau bagikan inovasi pembelajaran terbaikmu.
               </p>
 
@@ -250,17 +250,17 @@
                 </div>
               </form>
 
-              <!-- Primary CTA Buttons -->
+                <!-- Primary CTA Buttons -->
               <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
                 <button onclick="navigateTo('jelajah')" class="px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/20 transition flex items-center gap-2 active:scale-[0.98]">
                   <i data-lucide="play-circle" class="w-5 h-5"></i>
                   <span>Jelajahi Game</span>
                 </button>
-                <button onclick="navigateTo('ruang-guru')" class="px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur border border-white/30 text-white font-bold text-sm sm:text-base transition flex items-center gap-2">
+                <button onclick="navigateTo('ruang-guru')" class="px-5 py-3 rounded-xl bg-slate-900/80 hover:bg-slate-900 backdrop-blur border border-white/40 text-white font-bold text-sm sm:text-base transition flex items-center gap-2">
                   <i data-lucide="graduation-cap" class="w-5 h-5 text-amber-300"></i>
                   <span>Ruang Guru</span>
                 </button>
-                <button onclick="openAuthOrCreateModal()" class="px-5 py-3 rounded-xl bg-green-600 hover:bg-green-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-green-900/30 transition flex items-center gap-2">
+                <button onclick="openAuthOrCreateModal()" class="px-5 py-3 rounded-xl bg-green-600 hover:bg-green-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-green-950/40 transition flex items-center gap-2">
                   <i data-lucide="upload-cloud" class="w-5 h-5 text-amber-200"></i>
                   <span>Kirim Karya</span>
                 </button>
